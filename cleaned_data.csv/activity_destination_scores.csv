@@ -1,0 +1,10 @@
+Destination,Activity_Type,Activity_Demand,Purpose_Match,Activity_Congestion_Score,Activity_Alternative_Score,Activity_Congestion_Label,Activity_Recommendation_Score,Recommendation_Reason
+Tsum Valley,Trekking,2459.0,1.0,0.0,1.0,Low,1.0,Tsum Valley is recommended for trekking because it has low trekking pressure and an alternative score of 1.00.
+Humla,Trekking,3098.0,1.0,0.0682765252624985,0.9317234747375015,Low,0.9726893898950006,Humla is recommended for trekking because it has low trekking pressure and an alternative score of 0.93.
+Nar Phu,Trekking,4614.0,1.0,0.23025964309966238,0.7697403569003376,Low,0.9078961427601351,Nar Phu is recommended for trekking because it has low trekking pressure and an alternative score of 0.77.
+Mustang,Trekking,5026.0,1.0,0.2742814402955143,0.7257185597044857,Low,0.8902874238817943,Mustang is recommended for trekking because it has low trekking pressure and an alternative score of 0.73.
+Manaslu,Trekking,5821.0,1.0,0.35922641303993735,0.6407735869600626,Medium,0.856309434784025,Manaslu is recommended for trekking because it has medium trekking pressure and an alternative score of 0.64.
+Pokhara Paragliding,Adventure / Paragliding,112876.0,1.0,0.4675799908654492,0.5324200091345507,Medium,0.8129680036538203,Pokhara Paragliding is included as an adventure tourism activity using monthly paragliding participation data.
+Upper Dolpa,Trekking,7028.0,1.0,0.48819318298021225,0.5118068170197878,Medium,0.8047227268079151,Upper Dolpa is recommended for trekking because it has medium trekking pressure and an alternative score of 0.51.
+Lower Dolpa,Trekking,9312.0,1.0,0.7322363499591584,0.26776365004084157,High,0.7071054600163367,Lower Dolpa is recommended for trekking because it has high trekking pressure and an alternative score of 0.27.
+Kanchenjunga,Trekking,11818.0,1.0,0.9999999998931509,1.0684908513525215e-10,High,0.6000000000427396,Kanchenjunga is recommended for trekking because it has high trekking pressure and an alternative score of 0.00.

@@ -1,0 +1,222 @@
+{
+  "Annapurna Conservation Area": {
+    "category": "Conservation area",
+    "location": "Gandaki Province",
+    "best_for": "Trekking and mountain culture",
+    "highlights": [
+      "Himalayan trails",
+      "Mountain villages",
+      "Panoramic views"
+    ],
+    "summary": "Nepal's largest conservation area and one of the strongest trekking regions, known for Himalayan scenery, diverse landscapes, and village-based tourism."
+  },
+  "Apinappa Conservation Area": {
+    "category": "Conservation area",
+    "location": "Far-western Nepal",
+    "best_for": "Remote nature exploration",
+    "highlights": [
+      "Remote landscape",
+      "High hills",
+      "Low crowds"
+    ],
+    "summary": "A remote far-western conservation landscape with strong potential for low-crowd nature tourism and balanced regional visitor development."
+  },
+  "Banke National Park": {
+    "category": "National park",
+    "location": "Lumbini Province",
+    "best_for": "Wildlife and low-crowd travel",
+    "highlights": [
+      "Wildlife habitat",
+      "Forests",
+      "Under-visited route"
+    ],
+    "summary": "A western Terai national park suitable for wildlife-oriented travel and lower-pressure tourism compared with Nepal's busiest parks."
+  },
+  "Bardiya National Park": {
+    "category": "National park",
+    "location": "Lumbini Province",
+    "best_for": "Wildlife safari",
+    "highlights": [
+      "Jungle safari",
+      "River landscapes",
+      "Wildlife viewing"
+    ],
+    "summary": "A major western Nepal wildlife destination valued for safari experiences, forest landscapes, and a quieter alternative to the most crowded wildlife circuits."
+  },
+  "Chitwan National Park": {
+    "category": "National park",
+    "location": "Bagmati / Madhesh region",
+    "best_for": "Wildlife and family travel",
+    "highlights": [
+      "Jungle safari",
+      "Tharu culture",
+      "High visitor appeal"
+    ],
+    "summary": "One of Nepal's best-known wildlife destinations, popular for jungle safari, cultural experiences, and accessible nature-based tourism."
+  },
+  "Dhorpatan Hunting Reserve": {
+    "category": "Hunting reserve",
+    "location": "Western Nepal",
+    "best_for": "Special-interest adventure",
+    "highlights": [
+      "Highland terrain",
+      "Remote valleys",
+      "Special permit travel"
+    ],
+    "summary": "Nepal's only hunting reserve, offering a remote highland landscape and niche adventure tourism potential for specialist travellers."
+  },
+  "Gaurishankar Conservation Area": {
+    "category": "Conservation area",
+    "location": "Central Himalaya",
+    "best_for": "Mountain scenery",
+    "highlights": [
+      "Himalayan views",
+      "Trekking potential",
+      "Local settlements"
+    ],
+    "summary": "A central Himalayan conservation area with mountain landscapes, local settlements, and potential for quieter trekking and nature experiences."
+  },
+  "Kanchanjunga Conservation Area": {
+    "category": "Conservation area",
+    "location": "Eastern Nepal",
+    "best_for": "Remote trekking",
+    "highlights": [
+      "Eastern Himalaya",
+      "Remote trails",
+      "High mountains"
+    ],
+    "summary": "A remote eastern Himalayan destination associated with mountain trekking, high-altitude landscapes, and less crowded adventure tourism."
+  },
+  "Khaptad National Park": {
+    "category": "National park",
+    "location": "Far-western Nepal",
+    "best_for": "Peaceful landscapes",
+    "highlights": [
+      "Grasslands",
+      "Forests",
+      "Spiritual atmosphere"
+    ],
+    "summary": "A peaceful far-western national park known for open grasslands, forests, and a calm landscape suited for slow travel and regional tourism growth."
+  },
+  "Koshi Tappu Wildlife Reserve": {
+    "category": "Wildlife reserve",
+    "location": "Eastern Terai",
+    "best_for": "Birdwatching and wetlands",
+    "highlights": [
+      "Wetlands",
+      "Birdlife",
+      "River ecosystem"
+    ],
+    "summary": "A wetland wildlife reserve in eastern Nepal, especially suitable for birdwatching, river ecology, and nature-focused visitor experiences."
+  },
+  "Krishnasar Conservation Area": {
+    "category": "Conservation area",
+    "location": "Western Terai",
+    "best_for": "Wildlife conservation interest",
+    "highlights": [
+      "Blackbuck habitat",
+      "Open grassland",
+      "Conservation learning"
+    ],
+    "summary": "A smaller conservation area linked with blackbuck habitat, useful for education-focused tourism and low-impact wildlife visits."
+  },
+  "Langtang National Park": {
+    "category": "National park",
+    "location": "North of Kathmandu",
+    "best_for": "Accessible Himalayan trekking",
+    "highlights": [
+      "Trekking routes",
+      "Mountain valleys",
+      "Close to Kathmandu"
+    ],
+    "summary": "A Himalayan national park accessible from Kathmandu, known for trekking routes, mountain valleys, and strong adventure tourism appeal."
+  },
+  "Makalu Barun National Park": {
+    "category": "National park",
+    "location": "Eastern Himalaya",
+    "best_for": "Wilderness and trekking",
+    "highlights": [
+      "High mountains",
+      "Remote wilderness",
+      "Biodiversity"
+    ],
+    "summary": "A remote eastern Himalayan park with wilderness landscapes, high mountains, and strong potential for specialist trekking and nature tourism."
+  },
+  "Manaslu Conservation Area": {
+    "category": "Conservation area",
+    "location": "Gorkha region",
+    "best_for": "Circuit trekking",
+    "highlights": [
+      "Mountain circuit",
+      "Cultural villages",
+      "Adventure travel"
+    ],
+    "summary": "A Himalayan conservation area recognised for circuit-style trekking, cultural villages, and growing adventure tourism interest."
+  },
+  "Parsa Wildlife Reserve": {
+    "category": "Wildlife reserve",
+    "location": "Central Terai",
+    "best_for": "Wildlife and forest tourism",
+    "highlights": [
+      "Terai forest",
+      "Wildlife habitat",
+      "Less crowded alternative"
+    ],
+    "summary": "A Terai wildlife destination with forest habitat and potential as a quieter wildlife alternative within southern Nepal's tourism network."
+  },
+  "Rara National Park": {
+    "category": "National park",
+    "location": "Karnali Province",
+    "best_for": "Lake and quiet nature",
+    "highlights": [
+      "Rara Lake",
+      "Remote beauty",
+      "Peaceful travel"
+    ],
+    "summary": "A remote Karnali destination centred around Rara Lake, attractive for peaceful nature travel and less-crowded scenic experiences."
+  },
+  "Sagarmatha National Park": {
+    "category": "National park",
+    "location": "Everest region",
+    "best_for": "Everest and high mountains",
+    "highlights": [
+      "Everest region",
+      "Sherpa culture",
+      "Iconic trekking"
+    ],
+    "summary": "A globally recognised Himalayan destination associated with Everest, high-altitude trekking, Sherpa culture, and iconic mountain tourism."
+  },
+  "Shey Phoksundo National Park": {
+    "category": "National park",
+    "location": "Dolpa region",
+    "best_for": "Remote lake and wilderness",
+    "highlights": [
+      "Phoksundo Lake",
+      "Dolpa culture",
+      "Remote trekking"
+    ],
+    "summary": "A remote Dolpa national park known for Phoksundo Lake, dramatic landscapes, and wilderness travel experiences."
+  },
+  "Shivapuri Nagarjun National Park": {
+    "category": "National park",
+    "location": "Kathmandu Valley fringe",
+    "best_for": "Short nature trips",
+    "highlights": [
+      "Near Kathmandu",
+      "Day hiking",
+      "Forest landscape"
+    ],
+    "summary": "A national park close to Kathmandu, suitable for short hikes, forest escapes, and accessible nature experiences for visitors with limited time."
+  },
+  "Shukla Phata Wildlife Reserve": {
+    "category": "Wildlife reserve",
+    "location": "Far-western Terai",
+    "best_for": "Grassland and wildlife",
+    "highlights": [
+      "Grasslands",
+      "Wildlife viewing",
+      "Far-west route"
+    ],
+    "summary": "A far-western wildlife reserve known for grassland habitat and nature tourism potential, useful for spreading tourism beyond core destinations."
+  }
+}

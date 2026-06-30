@@ -1,0 +1,85 @@
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# ===========================
+# Jupyter Notebook
+# ===========================
+.ipynb_checkpoints/
+
+# ===========================
+# VS Code
+# ===========================
+.vscode/
+
+# ===========================
+# Environment Variables
+# ===========================
+.env
+.env.*
+
+# ===========================
+# OS Files
+# ===========================
+.DS_Store
+Thumbs.db
+
+# ===========================
+# Python Build Files
+# ===========================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ===========================
+# Logs
+# ===========================
+*.log
+
+# ===========================
+# Cache
+# ===========================
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# ===========================
+# Streamlit
+# ===========================
+.streamlit/secrets.toml
+
+# ===========================
+# Generated Reports
+# ===========================
+*.html
+
+# Ignore all PDFs except dissertation
+*.pdf
+!20049048 Shreyas Budhathoki.pdf
+
+# ===========================
+# Large Archives
+# ===========================
+*.zip
+*.rar
+*.7z
+
+# ===========================
+# Temporary Files
+# ===========================
+*.tmp
+*.bak
+*.swp
+
+# Pictures
+Picture/
